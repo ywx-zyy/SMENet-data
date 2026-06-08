@@ -1,0 +1,2 @@
+# SMENet-data
+infrared images
